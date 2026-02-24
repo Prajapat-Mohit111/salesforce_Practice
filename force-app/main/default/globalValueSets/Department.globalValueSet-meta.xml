@@ -10,6 +10,11 @@
         <default>false</default>
         <label>IT</label>
     </customValue>
+        <customValue>
+        <fullName>TAX</fullName>
+        <default>false</default>
+        <label>TAX</label>
+    </customValue>
     <customValue>
         <fullName>Finance</fullName>
         <default>false</default>
